@@ -24,3 +24,16 @@
   - [Python DataFrame 문자열 포함 확인 str.contains()](https://ponyozzang.tistory.com/622)
   - [How to test if a string contains one of the substrings in a list, in pandas?](https://stackoverflow.com/questions/26577516/how-to-test-if-a-string-contains-one-of-the-substrings-in-a-list-in-pandas)
   - [R, Python 분석과 프로그래밍의 친구 (by R Friend)](https://rfriend.tistory.com/)
+
+- RDS, ElastiCache, Docker
+  - [아마존 RDS의 개념과 RDS와 EC2 연동하기](https://developer111.tistory.com/52)
+  - [[AWS] Spring Boot로 ElastiCache 간단한 실습해보기](https://devlog-wjdrbs96.tistory.com/314)
+  - [Ubuntu에 Redis-Cli 설치하려면?](https://webisfree.com/2017-11-07/ubuntu%EC%97%90-redis-cli-%EC%84%A4%EC%B9%98%ED%95%98%EB%A0%A4%EB%A9%B4)
+  - [[Linux ]Ubuntu 22.04 에 Docker Desktop 설치하기(+추가설정)](https://velog.io/@denver_almighty/Linux-Ubuntu-22.04-%EC%97%90-Docker-Desktop-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0%EC%B6%94%EA%B0%80%EC%84%A4%EC%B2%AD)
+  - [[Springboot + MySQL + Docker] 도커를 이용한 멀티 컨테이너 환경 구성 (Docker-compose)](https://velog.io/@dhk22/Springboot-MySQL-Docker-%EB%8F%84%EC%BB%A4%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EB%A9%80%ED%8B%B0-%EC%BB%A8%ED%85%8C%EC%9D%B4%EB%84%88-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%84%B1-Docker-compose)
+  - [Docker Compose에서 각 서비스 컨테이너에 쓰이는 환경변수를 다루는 방법](https://seongjin.me/environment-variables-in-docker-compose/)
+  - [[Docker] 도커 컨테이너 내부에서 외부 mysql 접속](https://gitlab.mintech.kr/-/snippets/140)
+  - [Docker Docs - Using the “--env-file” option](https://docs.docker.com/compose/environment-variables/)
+  - [[Docker] Ubuntu에 도커 설치하기](https://cigiko.cafe24.com/docker-ubuntu%EC%97%90-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0/)
+  - [도커 권한문제 해결하기: "Got permission denied while trying to connect to the Docker daemon socket"](https://seulcode.tistory.com/557)
+  - [Docker 배포하기](https://phin09.tistory.com/80)
